@@ -1,0 +1,7 @@
+/public/
+*.deb
+*.AppImage
+*.gpg
+*.asc
+*.tar.gz
+__pycache__/

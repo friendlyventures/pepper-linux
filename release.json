@@ -1,0 +1,12 @@
+{
+  "previous": null,
+  "sha256": {
+    "Pepper-1.1.1-amd64.AppImage": "77bcaa9309f2cf7d497f013eba45326c3af2f88d6f8cfe8db2e6834f9cb5917b",
+    "SHA256SUMS": "9c8b5b163555fb50f05da69e72c1f9bb705207880e28a5e0d14607ecb3e74a0b",
+    "SHA256SUMS.asc": "ab1ec7f7a24e1e8f8857bc59b64ec628339e33fc2f041da478064afd23147676",
+    "pepper-apt-indexes.tar.gz": "b8ad264e83ec0185e82fefbf1b56664fe0fd58edaad581d3b5e1bebbd29fef94",
+    "pepper-archive-keyring.gpg": "b7446b2f7c22ab16d570794ac4c3622747702836706285707011328f034f33d6",
+    "pepper_1.1.1_amd64.deb": "6338e1c0bee56b49bc0203cac55e10fbfd607e56e03c9de33df5c273ad5c125d"
+  },
+  "version": "1.1.1"
+}
