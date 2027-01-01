@@ -1,13 +1,13 @@
 {
-  "previous": "1.1.21",
+  "previous": "1.1.22",
   "sha256": {
-    "Pepper-1.1.22-amd64.AppImage": "a28ced70994cf520100f82eed0621782100177f2d03afc19a6d8b8c5a26af877",
-    "SHA256SUMS": "c44cbaf597a88a16da2c8c4e3669e03c8dc913c5c0bd5904e6e270a5c55aeb81",
-    "SHA256SUMS.asc": "4fc533011839b8497de430204bc7c8ee08948afa73e26309528d559577f8d948",
-    "pepper-apt-indexes.tar.gz": "71014e4ec5c9deedcdd73972f434b10badfbf1e9391d1ca9e07cce728de0288d",
+    "Pepper-1.1.23-amd64.AppImage": "b177a1fee961b23e31ff40900daa621d495fd181d7fce4e36d8ee11d81e90ee4",
+    "SHA256SUMS": "284f2073e0db87ee4bfaaadcae28c948031a3a6c471a748e093be514b9fefcc9",
+    "SHA256SUMS.asc": "29ee542659066bfb27634273c631a6ac2f9210741cb65bd5f95bc0212093a1c8",
+    "pepper-apt-indexes.tar.gz": "328e396a2769cb97b179424b24fafcf28239070f05986b891c9073bcf1244573",
     "pepper-archive-keyring.gpg": "b7446b2f7c22ab16d570794ac4c3622747702836706285707011328f034f33d6",
-    "pepper_1.1.21_amd64.deb": "635704346e7a95a5875c920d9664529fe116aa46d982fd67508768167e89612f",
-    "pepper_1.1.22_amd64.deb": "bbb3eda2ea95750b8d7cc0320dfe0f333a6a554e35d29243eb233c8aeeee366a"
+    "pepper_1.1.22_amd64.deb": "bbb3eda2ea95750b8d7cc0320dfe0f333a6a554e35d29243eb233c8aeeee366a",
+    "pepper_1.1.23_amd64.deb": "9b6a7cbbb6918865039c38f62cc1897c181e9d790e47bc8da2c34a0e651e7ef7"
   },
-  "version": "1.1.22"
+  "version": "1.1.23"
 }
